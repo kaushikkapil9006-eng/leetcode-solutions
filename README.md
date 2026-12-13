@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0231-power-of-two) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -455,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0078-subsets) |
 | [0357-count-numbers-with-unique-digits](https://github.com/kaushikkapil9006-eng/leetcode-solutions/tree/master/0357-count-numbers-with-unique-digits) |
 ## Greedy
 |  |
